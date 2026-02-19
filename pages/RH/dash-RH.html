@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Dashboard RH - Divin Security</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+<style>
+/* LAYOUT */
+.dashboard-container{
+    display:flex;
+    min-height:100vh;
+}
+
+/* MAIN CONTENT */
+.div-content{
+    flex:1;
+    padding:25px;
+}
+
+/* KPI CARDS */ /* ACTIVITY PANEL */ /* FOOT BOX */
+.kpi-card , .activity-box, .bottom-box{
+    background:#f8f8fa;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    border-radius:12px;
+    padding:20px;
+}
+.kpi-card:hover{
+    background:#e0e0e3;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+/* TABLE */
+.table-dark-custom{
+    background:#f0f1f3;
+    color:white;
+}
+
+
+/* RESPONSIVE */
+@media(max-width:992px){
+    .sidebar{
+        display:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- DASHBOARD -->
+<div class="dashboard-container">
+
+    <!-- MAIN CONTENT -->
+<div class="div-content container-fluid">
+
+<!-- KPI ROW -->
+<div class="row g-3 mt-3">
+
+    <div class="col-md-3">
+        <div class="kpi-card">
+            <h6>Agents Totaux</h6>
+            <h2>142</h2>
+            <p class="text-success">+8 ce mois-ci</p>
+            <button class="btn btn-outline-dark w-100">Voir liste</button>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="kpi-card">
+            <h6>Agents en service</h6>
+            <h2>96</h2>
+            <p>En patrouille / site</p>
+            <button class="btn btn-outline-dark w-100">Détails</button>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="kpi-card">
+            <h6>Agents en congé</h6>
+            <h2>18</h2>
+            <button class="btn btn-warning w-100">Gérer congés</button>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="kpi-card">
+            <h6>Contrats actifs</h6>
+            <h2>128</h2>
+            <button class="btn btn-outline-dark w-100">Voir contrats</button>
+        </div>
+    </div>
+
+</div>
+
+<!-- PLANNING + ACTIVITÉ -->
+<div class="row g-3 mt-4">
+    <div class="col-lg-8">
+        <div class="activity-box">
+
+        <h5>Planning des Agents</h5>
+        <p>Aujourd’hui : 24 Avril 2024</p>
+
+        <table class="table table-dark-custom">
+        <thead>
+        <tr>
+        <th>Nom</th>
+        <th>Poste</th>
+        <th>Horaire</th>
+        <th>Statut</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td>Pierre L.</td>
+        <td>Garde Site</td>
+        <td>06:00 - 17:00</td>
+        <td class="text-success">En service</td>
+        </tr>
+
+        <tr>
+        <td>David K.</td>
+        <td>Garde Site</td>
+        <td>12:00 - 22:00</td>
+        <td class="text-warning">Détails</td>
+        </tr>
+
+        <tr>
+        <td>Emilie N.</td>
+        <td>Intervention</td>
+        <td>20:00 - 04:00</td>
+        <td class="text-secondary">En repos</td>
+        </tr>
+        </tbody>
+        </table>
+
+        <a class="btn btn-outline-dark w-100">Voir tout le planning</a>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+    <div class="activity-box">
+    <h5>Activité RH récente</h5>
+
+    <ul class="list-unstyled">
+        <li>✅ Nouveau recrutement - Agent Mathieu</li>
+        <li>📄 Contrat renouvelé - Entreprise Luxe</li>
+        <li>🏖️ Congé approuvé - Pierre L.</li>
+        <li>🎓 Formation validée - Groupe A</li>
+        </ul>
+        </div>
+    </div>
+
+</div>
+
+<!-- BOTTOM SECTION -->
+<div class="row g-3 mt-4">
+
+<div class="col-md-8">
+<div class="bottom-box">
+<h5>Recrutement</h5>
+<p>Candidats en attente : <b>12</b></p>
+<p>Entretiens prévus : <b>4</b></p>
+<a class="btn btn-outline-dark">Gérer recrutement</a>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="bottom-box">
+<h5>Formation</h5>
+<p>Formations en cours : <b>3</b></p>
+<p>Agents certifiés ce mois : <b>15</b></p>
+<a class="btn btn-outline-dark">Voir formations</a>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
